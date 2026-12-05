@@ -11,6 +11,8 @@ Books that I read and liked!
 - ⭐️⭐️⭐️ Résister, Salomé Saqué
 - ⭐️⭐️ Militer à tout prix
 - ⭐️ Les Mains du miracle, Joseph Kessel
+- ⭐️⭐️⭐️ Le Petit Prince, Antoine de Saint-Exupéry
+- ⭐️⭐️⭐️ Jade et les sacrés mystères de la vie, François Garagnon
 
 ### Comics (BD)
 
